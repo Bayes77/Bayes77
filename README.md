@@ -1,7 +1,24 @@
-## Hi there 👋
+<h1>Hi, I'm Matthew! <br/><a>Cybersecurity Professional</a>, Programmer</a>
+
+<h2>👨‍💻Cybersecurity Projects:</h2>
+
+- <b>Active Directory HomeLab Build</b>
+  - 
+- <b>Organizational Unit and Group Policy Manegement</b>
+  - 
+- <b>SIEM Build</b>
+  - 
+- <b>Attack Simulation Using Atomic Red</b>
+  - 
+- <b>Active Directory Security Auditing</b>
+  - 
+- <b>Incident Investigation and Forensic Auditing</b>
+  - 
+
+
 
 <!--
-**Bayes77/Bayes77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
